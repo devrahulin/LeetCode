@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/factorial-trailing-zeroes">172. Factorial Trailing Zeroes</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
