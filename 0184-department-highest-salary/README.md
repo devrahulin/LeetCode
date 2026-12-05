@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/department-highest-salary">184. Department Highest Salary</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
