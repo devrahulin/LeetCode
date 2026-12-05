@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/customers-who-never-order">183. Customers Who Never Order</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
