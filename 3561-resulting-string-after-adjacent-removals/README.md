@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/resulting-string-after-adjacent-removals">3561. Resulting String After Adjacent Removals</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
