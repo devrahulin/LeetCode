@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters">2086. Minimum Number of Food Buckets to Feed the Hamsters</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
