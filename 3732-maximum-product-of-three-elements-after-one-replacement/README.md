@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement">3732. Maximum Product of Three Elements After One Replacement</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
