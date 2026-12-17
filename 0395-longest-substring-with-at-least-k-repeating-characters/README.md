@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters">395. Longest Substring with At Least K Repeating Characters</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
