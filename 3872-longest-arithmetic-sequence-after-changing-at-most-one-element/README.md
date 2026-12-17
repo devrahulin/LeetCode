@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element">3872. Longest Arithmetic Sequence After Changing At Most One Element</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
