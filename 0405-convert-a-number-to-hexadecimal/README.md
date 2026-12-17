@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/convert-a-number-to-hexadecimal">405. Convert a Number to Hexadecimal</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
