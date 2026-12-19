@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/implement-rand10-using-rand7">470. Implement Rand10() Using Rand7()</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
