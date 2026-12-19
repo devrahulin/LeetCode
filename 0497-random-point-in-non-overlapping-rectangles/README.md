@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/random-point-in-non-overlapping-rectangles">497. Random Point in Non-overlapping Rectangles</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
