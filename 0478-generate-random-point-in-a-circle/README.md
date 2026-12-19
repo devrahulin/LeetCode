@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/generate-random-point-in-a-circle">478. Generate Random Point in a Circle</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
