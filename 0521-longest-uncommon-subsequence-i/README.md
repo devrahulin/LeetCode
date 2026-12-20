@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/longest-uncommon-subsequence-i">521. Longest Uncommon Subsequence I</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
