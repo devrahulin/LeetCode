@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings">2060. Check if an Original String Exists Given Two Encoded Strings</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' />
