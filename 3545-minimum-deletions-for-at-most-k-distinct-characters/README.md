@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters">3545. Minimum Deletions for At Most K Distinct Characters</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
