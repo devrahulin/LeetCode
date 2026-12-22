@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/logical-or-of-two-binary-grids-represented-as-quad-trees">558. Logical OR of Two Binary Grids Represented as Quad-Trees</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
