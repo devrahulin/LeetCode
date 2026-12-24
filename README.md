@@ -1,10 +1,12 @@
 # ⚡ LeetCode Solutions
 
-Personal repository containing curated LeetCode solutions, structured by programming language and difficulty level. hi
+Personal repository containing curated LeetCode solutions, structured by programming language and difficulty level.
 
 ## 📊 Progress Overview
 
-**Total Unique Problems:** `129`
+**Total Problem Directories:** `600+` (plus curated language folders and study guides)
+
+> **Note:** In addition to the earlier language-folder breakdown (`129` problems) below, solutions are organized in 600+ numbered problem directories at the repository root across Python, Kotlin, Java, C++, Go, JavaScript, TypeScript, MySQL, Bash, and Rust.
 
 | Language | Easy | Medium | Hard | Total |
 | :--- | :---: | :---: | :---: | :---: |
@@ -29,6 +31,7 @@ Personal repository containing curated LeetCode solutions, structured by program
 
 ```text
 LeetCode/
+├── <id>-<problem-slug>/   # 600+ numbered problem directories
 ├── Python/
 │   ├── Easy/
 │   ├── Medium/
@@ -38,16 +41,17 @@ LeetCode/
 │   ├── Medium/
 │   └── Hard/
 ├── Rust/
-│   ├── Easy/
-│   ├── Medium/
-│   └── Hard/
+│   └── Medium/
 ├── Java/
 ├── C++/
 ├── JavaScript/
 ├── Patterns/
 ├── NEETCODE_150.md
 ├── GRIND_75.md
+├── GRIND_100.md
 ├── STRIVER_SDE.md
+├── AUTHOR_DSA.md
+├── AUTHOR_ADSA.md
 └── README.md
 ```
 
