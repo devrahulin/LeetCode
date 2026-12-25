@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/construct-string-from-binary-tree">606. Construct String from Binary Tree</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
