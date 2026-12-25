@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/minimum-index-sum-of-two-lists">599. Minimum Index Sum of Two Lists</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
