@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/kth-smallest-number-in-multiplication-table">668. Kth Smallest Number in Multiplication Table</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' />
