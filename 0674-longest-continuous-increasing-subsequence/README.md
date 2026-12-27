@@ -1,0 +1,1 @@
+﻿<h2><a href="https://leetcode.com/problems/longest-continuous-increasing-subsequence">674. Longest Continuous Increasing Subsequence</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
