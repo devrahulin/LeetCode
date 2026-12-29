@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/employee-importance">690. Employee Importance</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
