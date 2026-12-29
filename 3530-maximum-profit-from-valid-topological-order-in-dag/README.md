@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag">3530. Maximum Profit from Valid Topological Order in DAG</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' />
