@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/kth-distinct-string-in-an-array">2053. Kth Distinct String in an Array</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
