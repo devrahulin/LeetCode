@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/design-hashset">705. Design HashSet</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
