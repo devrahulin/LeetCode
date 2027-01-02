@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/1-bit-and-2-bit-characters">717. 1-bit and 2-bit Characters</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
