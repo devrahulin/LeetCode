@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/k-th-smallest-prime-fraction">786. K-th Smallest Prime Fraction</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
