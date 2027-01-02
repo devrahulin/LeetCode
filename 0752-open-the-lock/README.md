@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/open-the-lock">752. Open the Lock</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
