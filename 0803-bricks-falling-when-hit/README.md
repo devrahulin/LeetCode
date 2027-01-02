@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/bricks-falling-when-hit">803. Bricks Falling When Hit</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' />
