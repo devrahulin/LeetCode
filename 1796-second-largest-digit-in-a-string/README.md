@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/second-largest-digit-in-a-string">1796. Second Largest Digit in a String</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
