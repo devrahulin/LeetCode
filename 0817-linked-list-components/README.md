@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/linked-list-components">817. Linked List Components</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
