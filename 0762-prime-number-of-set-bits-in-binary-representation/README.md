@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation">762. Prime Number of Set Bits in Binary Representation</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
