@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/prefix-and-suffix-search">745. Prefix and Suffix Search</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' />
