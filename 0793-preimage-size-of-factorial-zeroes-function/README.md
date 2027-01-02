@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/preimage-size-of-factorial-zeroes-function">793. Preimage Size of Factorial Zeroes Function</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' />
