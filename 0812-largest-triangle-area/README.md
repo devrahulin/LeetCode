@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/largest-triangle-area">812. Largest Triangle Area</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
