@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/shortest-completing-word">748. Shortest Completing Word</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' />
